@@ -488,7 +488,7 @@ Response:
 		"statusText":""
 	},
 	"data":{
-            "[devices]”:[{
+            "[devices]":[{
 		"id":"",
         "name": "",
         "isOwned": ""
@@ -832,7 +832,7 @@ Response:
 		"statusText":""
 	},
 	"data":{
-            "[roles]”:[{
+            "[roles]":[{
 	           "id":"",
                "name": "",
                "deviceTypeName": "",
@@ -1118,7 +1118,7 @@ Response:
 		"statusText":""
 	},
 	"data":{
-            "[roles]”:[{
+            "[roles]":[{
                "deviceTypeName": "",
                "deviceTypeId": "",
                "deviceName":"",
@@ -1433,4 +1433,3 @@ Response:
 | 2  | Parameter Error |
 | 3  |     Time Out   |
 | 4  |   Access Denied           | 
-
