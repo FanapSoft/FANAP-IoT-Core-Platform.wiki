@@ -13,11 +13,14 @@ Access management functionality defines different access patterns for users and 
 
   ## How to Use
    ![N|Solid](http://s9.picofile.com/file/8345524968/process.PNG)
+   
+   
 **If you are the owner of the sandbox:**
 1- First you should define a deviceType. 
 2- Then a device role which indicates the access pattern to data fields of the real device should be defined. 
 3- You should register the real device in Fanap IoT Core Platform by creating the device module.
 4- After device definition, data transfer between the real device and the platform will be available through mqtt broker. 
+
 **If a non-owner of a device wants to access it:**
 1- A user role should be defined for a deviceType.
 2- Then the defined role for a device can be granted to a user. (You grant the device-role pair to a user)
@@ -327,10 +330,10 @@ header: {userToken , timeStamp}
 Parameters:
         "name":"",
         "label":"",
-	    "deviceTypeId":"",
-	    "serialNumber":"",
+        "deviceTypeId":"",
+        "serialNumber":"",
         "pushURL":"",
-	    "[attributeValues]":[
+        "[attributeValues]":[
 		{
 			"name":"",
 			"value":""
@@ -1106,8 +1109,8 @@ parameters:
         "username":"",
         "roleId":"",
         "sortBy":"", 
-    	"pageNumber":"",
-	    "pageSize":""
+        "pageNumber":"",
+        "pageSize":""
 
 
 Response:
@@ -1125,7 +1128,7 @@ Response:
                "deviceId":"",
                "roleName":"",
                "roleId":"",
-	           "username":"",  
+               "username":"",  
                "userid":""
             }]
 	}
@@ -1263,7 +1266,7 @@ header: {userToken , timeStamp}
 parameters: 
      "[attributes]":[{
          "name":"",
-	     "value":""
+         "value":""
      }]
 
 Response:
@@ -1387,7 +1390,7 @@ header: {userToken , timeStamp}
 parameters:
      "[attributes]":[{
          "name":"",
-	     "value":""
+         "value":""
      }]
 
 Response:
