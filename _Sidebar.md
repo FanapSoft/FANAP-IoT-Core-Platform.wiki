@@ -25,3 +25,21 @@
 * [Device Edit](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Device-Edit)
 
 * [Device Delete](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Device-Delete)
+
+[Role](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Role)
+
+* [Role Add](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Role-Add)
+
+* [Role Show](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Role-Show)
+
+* [Role List](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Role-List)
+
+* [Role Update](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Role-Update)
+
+* [Role Delete](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Role-Delete)
+
+* [Role Grant](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Role-Grant)
+
+* [RoleGrant List](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/RoleGrant-List)
+
+* [Role Take](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Role-Take)
