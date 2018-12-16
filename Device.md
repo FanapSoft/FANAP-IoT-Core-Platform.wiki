@@ -1,0 +1,1 @@
+Each device is a virtual entity of a real device and it should be created based on the deviceType. 
