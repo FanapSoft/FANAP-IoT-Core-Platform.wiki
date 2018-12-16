@@ -46,8 +46,8 @@ Device is a virtual entity of a real device and it should be created based on th
 It refers to data transfer between the user and the device. Each user who owns a sandbox or access a device based on a specific role on a device, can transfer data to device. 
 
 ## Services
-  
-  ##### 1-DeviceType
+
+### 1-DeviceType
  
 DeviceType is a device template that defines the data structure and encryption ability for a device.
 You can List (and find), Show, Add and Delete deviceTypes in IoT platform. 
@@ -314,11 +314,12 @@ Response:
 
 
 
-  ##### 2. Device
+### 2. Device
   Each device is a virtual entity of a real device and it should be created based on the deviceType. 
  
 **2.1. Device Add**
 You can add a new device by using this service. (As mentioned before, after creating a deviceType, you have to add a "device role", then you can create a new device from that deviceType.)
+Before adding a new device, be sure that you have created the device role. [Role Add](**3.1.-Role-Add**)
 
 ###### **JSON Structure**
 
@@ -661,7 +662,7 @@ Response:
 | 5  |   Access Denied           | 
 
 
-  ##### 3-Role
+### 3-Role
 
 Role is created based on the deviceType. We have two kinds of roles in IoT Platform; "User Role" and "Device Role". 
 
@@ -671,7 +672,7 @@ You can "Add", "Show", "List (and Find)", "Update", "Delete", "Grant" ,"List the
 **Device Role** is the accessibility pattern of each device to the real device. After creating a deviceType, you have to create a **Device Role** from it. There are two points here. First, to create a device role, you are allowed to name it only “device”. In that way the device role can be recognizable among the roles. Second, you can only give RW or N permissions to the attributeTypes. Those attributes that has RW permissions are "data" and those with N permission are "metadata". Services provided for device role are "Role Add", "Role Show", "Role Update" and "Role List".
 
 **3.1. Role Add**
-This service add bothe a user role and a device role. Notice that in adding a device role you have to name it only “device” and attributes can have RW or N permissions.
+This service add both a user role and a device role. Notice that in adding a device role you have to name it only “device” and attributes can have RW or N permissions.
  
 ###### **JSON Structure**
 
