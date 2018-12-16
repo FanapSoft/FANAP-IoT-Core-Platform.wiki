@@ -1,15 +1,21 @@
   # Fanap IoT Core Platform
 
   ## Overview
-Fanap IoT Core platform is an open-source IoT platform that is designed to manage hardwares and devices which are connected to IoT ecosystem. 
+Fanap IoT Core platform is an open-source IoT platform that is designed to manage hardware and devices which are connected to the IoT ecosystem. 
 
 Fanap IoT Core Platform main features are:
- ##### 1- Device Management
-Device management functionality makes it easy to define and register devices and remotely manage  devices at scale.
- ##### 2- Data Management
+
+**1. Device Management**
+
+Device management functionality makes it easy to define and register devices and remotely manage devices at scale.
+
+**2. Data Management**
+
 Data management functionality Provides data storage, data transfer between devices and managing communications.
- ##### 3- Access Management
-Access management functionality defines different access patterns for users and manage them.
+
+**3. Access Management**
+
+Access management functionality defines different access patterns for users and manages them.
 
   ## How to Use
    ![N|Solid](http://s9.picofile.com/file/8345524968/process.PNG)
@@ -19,31 +25,31 @@ Access management functionality defines different access patterns for users and 
 1- First you should define a deviceType. 
 2- Then a device role which indicates the access pattern to data fields of the real device should be defined. 
 3- You should register the real device in Fanap IoT Core Platform by creating the device module.
-4- After device definition, data transfer between the real device and the platform will be available through mqtt broker. 
+4- After device definition, data transfer between the real device and the platform will be available through MQTT broker. 
 
 **If a non-owner of a device wants to access it:**
 1- A user role should be defined for a deviceType.
 2- Then the defined role for a device can be granted to a user. (You grant the device-role pair to a user)
-3- The user can transfer data to device based on the role that was granted to him.
+3- The user can transfer data to the device based on the role that was granted to him.
 
   ## Definitions
   
-  - **Sandbox :** Each user has their own isolated environment that can define their intended modules (including “deviceType”, “device” or “role”) there and do CRUD functions (Create, Read, Update, Delete) on them. 
-  - **Device Twin :** Device twin is a JSON document used to store and retrieve current state information for a device. This information is divided to two parts; “data” and “metadata”. The difference between data and metadata is the device accessibility to them. Those information which "device role" has RW (Read/Write) permission on them are “data” and those which the device has N (None) permission on them are “metadata”. User can only write on the metadata in device shadow. If he wants to change the device shadow information, he should first send his desired data to the real device and then the real device will update the device shadow.
-  - **DeviceType :** DeviceType is a template for a device structure. It identifies the data structure of a device and encryption ability of data transfer in a device. 
-  - **Role :** We have two kinds of role:
+  - ** Sandbox:** Each user has their own isolated environment that can define their intended modules (including “deviceType”, “device” or “role”) there and do CRUD functions (Create, Read, Update, Delete) on them. 
+  - **Device Twin:** Device twin is a JSON document used to store and retrieve current state information for a device. This information is divided into two parts; “data” and “metadata”. The difference between data and metadata is the device accessibility to them. That information which "device role" has RW (Read/Write) permission on them are “data” and those which the device has N (None) permission on them are “metadata”. A user can only write on the metadata in device shadow. If he wants to change the device shadow information, he should first send his desired data to the real device and then the real device will update the device shadow.
+  - ** DeviceType:** DeviceType is a template for a device structure. It identifies the data structure of a device and the encryption ability of data transfer in a device. 
+  - ** Role:** We have two kinds of roles:
     ###### **- User Role**
-    User role identifies the access pattern of a user to a device. It has been created based on the attributeTypes which were defined in the deviceType. (Permissions are R, W, RW and N)
+    User role identifies the access pattern of a user to a device. It has been created based on the attributeTypes which were defined in the deviceType. (Permissions are R, W, RW, and N)
     ###### **- Device Role**
     Device role identifies the accessibility of a real device to the information in device twin. The attributeType with RW permission is a data. Which means that the device with this role has RW access on it. 
-   The “Device Role” is created when a deviceType is defined; but at first all the attributeTypes has N (None) access. In order to change these permissions you have to update the “Device role”.
+   The “Device Role” is created when a deviceType is defined, but at first, all the attributeTypes has N (None) access. In order to change these permissions, you have to update the “Device role”.
 
-  - **Device :**
-Device is a virtual entity of a real device and it should be created based on the deviceType.
-  - **Role Granting :** 
- In Role granting a specific role of a specific device is granted to a user. This means that the user access the device with the defined permissions in the role. In other words, the pair of device-role can granted to a user that is not the owner of the device. We let the user to access the device (device twin) based on the defined pattern in the role. 
-- **DeviceData :**
-It refers to data transfer between the user and the device. Each user who owns a sandbox or access a device based on a specific role on a device, can transfer data to device. 
+  - ** Device:**
+A device is a virtual entity of a real device and it should be created based on the deviceType.
+  - **Role Granting:** 
+ In Role granting a specific role of a specific device is granted to a user. This means that the user accesses the device with the defined permissions in the role. In other words, the pair of device-role can granted to a user that is not the owner of the device. We let the user access the device (device twin) based on the defined pattern in the role. 
+- ** DeviceData:**
+It refers to data transfer between the user and the device. Each user who owns a sandbox or accesses a device based on a specific role on a device can transfer data to a device. 
 
 ## Services
 
@@ -256,7 +262,7 @@ Response:
 
  
 **1.3. DeviceType Delete** 
-By using this service, you can delete a deviceType. You can delete a deviceType only if there is no device created based on it. Otherwise, it will gives you an exception.(Device is in use)
+By using this service, you can delete a deviceType. You can delete a deviceType only if there is no device created based on it. Otherwise, it will give you an exception. (Device is in use)
 
 ###### **JSON Structure**
 
@@ -663,16 +669,16 @@ Response:
 
 ### 3-Role
 
-Role is created based on the deviceType. We have two kinds of roles in IoT Platform; "User Role" and "Device Role". 
+A role is created based on the deviceType. We have two kinds of roles in IoT Platform; "User Role" and "Device Role". 
 
 **User Role** is the accessibility pattern of each user to a device. Permissions for a user includes R (Read), W (Write), RW (Read/Write) and N (None).
 You can "Add", "Show", "List (and Find)", "Update", "Delete", "Grant" ,"List the granted" and "Take" a **User Role** in IoT platform.
 
-**Device Role** is the accessibility pattern of each device to the real device. After [creating a deviceType](#1-DeviceType), you have to create a **Device Role** from it. There are two points here. First, to create a device role, you are allowed to name it only “device”. In that way the device role can be recognizable among the roles. Second, you can only give RW or N permissions to the attributeTypes. Those attributes that has RW permissions are "data" and those with N permission are "metadata". Services provided for device role are "Role Add", "Role Show", "Role Update" and "Role List".
+**Device Role** is the accessibility pattern of each device to the real device. After [creating a deviceType](#1-DeviceType), you have to create a **Device Role** from it. There are two points here. First, to create a device role, you are allowed to name it only “device”. In that way, the device role can be recognized among the roles. Second, you can only give RW or N permissions to the attributeTypes. Those attributes that have RW permissions are "data" and those with N permission are "metadata". Services provided for device role are "Role Add", "Role Show", "Role Update" and "Role List".
 
 **3.1. Role Add**
 
-This service add both a user role and a device role. Notice that in adding a device role you have to name it only “device” and attributes can have RW or N permissions.
+This service adds both a user role and a device role. Notice that in adding a device role you have to name it only “device” and attributes can have RW or N permissions.
  
 ###### **JSON Structure**
 
@@ -967,7 +973,7 @@ Notice that:
 
 
 **3.5. Role Delete**
-This service delete a role. It’s been provided only for user role and device role can’t be deleted. 
+This service deletes a role. It’s been provided only for user role and device role can’t be deleted. 
 
 ###### **JSON Structure**
 
@@ -1028,8 +1034,8 @@ Response:
 
 
 **3.6. Role Grant**
-In Role granting, a specific role of a specific device is granted to a user. This means that the user access the device with the defined permissions in the role. In other words, the pair of device-role can granted to a user that is not the owner of the device. We let the user to access the device (device twin) based on the defined pattern in his role. 
-This service is only provided for user role.
+In Role granting, a specific role of a specific device is granted to a user. This means that the user access the device with the defined permissions in the role. In other words, the pair of device-role can granted to a user that is not the owner of the device. We let the user access the device (device twin) based on the defined pattern in his role. 
+This service is only provided for the user role.
 
  
 ###### **JSON Structure**
@@ -1252,7 +1258,7 @@ Response:
 
   ##### 4-DeviceData
 
-  It refers to data transfer between user and device. Each user who is the owner of a device or has an access to the device based on a role, and every real device outside the platform can transfer data to device data fields.
+  It refers to data transfer between user and device. Each user who is the owner of a device or has an access to the device based on a role and every real device outside the platform can transfer data to device data fields.
   
 **4.1. DeviceData Write**
 By using this service you can write on the data fields of a device (only the metadata). If your are the owner of the sandbox (the device creator), you can write on all the metadata of the device. Those users who has RW permission on a field can also write on the field. 
@@ -1379,7 +1385,7 @@ Response:
 
 
 **4.3. DeviceData Send**
-By using this service, you can send data to the real device. The fields that can be sent in this request are those which in the device role they have RW permission. If the device has the "RW" role on a datafield it can send data to the real device. Also, if the user has a RW or W permission on a data field, it can send the data to the real device.
+By using this service, you can send data to the real device. The fields that can be sent in this request are those which in the device role they have RW permission. If the device has the "RW" role on a data field it can send data to the real device. Also, if the user has an RW or W permission on a data field, it can send the data to the real device.
   
 ###### **JSON Structure**
 
