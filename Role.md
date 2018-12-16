@@ -1,0 +1,6 @@
+A role is created based on the deviceType. We have two kinds of roles in IoT Platform; "User Role" and "Device Role". 
+
+**User Role** is the accessibility pattern of each user to a device. Permissions for a user includes R (Read), W (Write), RW (Read/Write) and N (None).
+You can "Add", "Show", "List (and Find)", "Update", "Delete", "Grant" ,"List the granted" and "Take" a **User Role** in IoT platform.
+
+**Device Role** is the accessibility pattern of each device to the real device. After [creating a deviceType](#1-DeviceType), you have to create a **Device Role** from it. There are two points here. First, to create a device role, you are allowed to name it only “device”. In that way, the device role can be recognized among the roles. Second, you can only give RW or N permissions to the attributeTypes. Those attributes that have RW permissions are "data" and those with N permission are "metadata". Services provided for device role are "Role Add", "Role Show", "Role Update" and "Role List".
