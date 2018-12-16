@@ -1,6 +1,3 @@
-# Fanap IoT Core Platform
-
-## Overview
 Fanap IoT Core platform is an open-source IoT platform that is designed to manage hardware and devices which are connected to the IoT ecosystem. 
 
 Fanap IoT Core Platform main features are:
