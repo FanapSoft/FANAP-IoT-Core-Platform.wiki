@@ -43,3 +43,11 @@
 * [RoleGrant List](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/RoleGrant-List)
 
 * [Role Take](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Role-Take)
+
+[DeviceData](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData)
+
+* [DeviceData](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData-Write)
+
+* [DeviceData](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData-Read)
+
+* [DeviceData](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData-Send)
