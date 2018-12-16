@@ -13,3 +13,15 @@
 * [DeviceType List](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceType-List)
 
 * [DeviceType Delete](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceType-Delete)
+
+[Device](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Device)
+
+* [Device Add](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Device-Add)
+
+* [Device Show](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Device-Show)
+
+* [Device List](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Device-List)
+
+* [Device Edit](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Device-Edit)
+
+* [Device Delete](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Device-Delete)
