@@ -1,6 +1,6 @@
 This service shows a list of all deviceTypes in your sandbox. You can also find a certain deviceType by searching its name. This service also has pagination ability. 
 
-###### **JSON Structure**
+**JSON Structure**
 
 ```javascript
 url: ../devicetype
