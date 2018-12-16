@@ -318,8 +318,7 @@ Response:
   Each device is a virtual entity of a real device and it should be created based on the deviceType. 
  
 **2.1. Device Add**
-You can add a new device by using this service. (As mentioned before, after creating a deviceType, you have to add a "device role", then you can create a new device from that deviceType.)
-Before adding a new device, be sure that you have created the device role. [Role Add](**3.1.-Role-Add**)
+You can add a new device by using this service. (As mentioned before, after creating a deviceType, you have to [add a device role](#Role), then you can create a new device from that deviceType.)
 
 ###### **JSON Structure**
 
