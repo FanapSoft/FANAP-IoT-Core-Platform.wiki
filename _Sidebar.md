@@ -46,8 +46,8 @@
 
 [DeviceData](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData)
 
-* [DeviceData](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData-Write)
+* [DeviceData Write](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData-Write)
 
-* [DeviceData](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData-Read)
+* [DeviceData Read](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData-Read)
 
-* [DeviceData](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData-Send)
+* [DeviceData Send](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceData-Send)
