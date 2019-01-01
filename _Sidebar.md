@@ -1,4 +1,4 @@
-[Overview](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Overview)
+[Home](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Home)
 
 [Glossary](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Glossary)
 
