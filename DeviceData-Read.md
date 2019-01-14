@@ -30,7 +30,7 @@ Response:
 | 1  |  deviceId           | String        | Required          |
 
 
- ###### **Output Parameters**
+**Output Parameters**
 
 
 | #  | Field Name           |  Data Type    |   Validation Rule |
