@@ -8,7 +8,7 @@ Device management functionality makes it easy to define and register devices and
 
 **2. Data Management**
 
-Data management functionality Provides data storage, data transfer between devices and managing communications.
+Data management functionality provides data storage, data transfer between devices and managing communications.
 
 **3. Access Management**
 
