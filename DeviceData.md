@@ -1,1 +1,1 @@
-It refers to data transfer between user and device. Each user who is the owner of a device or has an access to the device based on a role and every real device outside the platform can transfer data to device data fields.
+It refers to data transfer between user and device. Each user who is the owner of a device or has access to the device based on a role and every real device outside the platform can transfer data to device data fields.
