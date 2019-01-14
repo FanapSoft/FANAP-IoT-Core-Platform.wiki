@@ -1,4 +1,4 @@
-This service add a new deviceType.
+This service adds a new deviceType.
 
 **JSON Structure**
 
