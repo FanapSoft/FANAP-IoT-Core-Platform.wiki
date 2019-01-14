@@ -1,4 +1,4 @@
-In Role granting, a specific role of a specific device is granted to a user. This means that the user access the device with the defined permissions in the role. In other words, the pair of device-role can granted to a user that is not the owner of the device. We let the user access the device (device twin) based on the defined pattern in his role. 
+In Role granting, a specific role of a specific device is granted to a user. This means that the user accesses the device with the defined permissions in the role. In other words, the pair of device-role can granted to a user that is not the owner of the device. We let the user access the device (device twin) based on the defined pattern in his role. 
 This service is only provided for the user role.
 
  **JSON Structure**
