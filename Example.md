@@ -131,3 +131,27 @@ Response for current device `HOST/deviceData/DIaa45678aeb7a94a28`:
     }
 }
 ```
+## Device Data
+For sending data to the device use `HOST/deviceData/todevice/{DEVICE_ID}`. For updating device attributes use 
+`HOST/deviceData/{DEVICE_ID}`.
+
+Update device fields (transmit over MQTT):
+```javascript
+POST: HOST/deviceData/todevice/DIaa45678aeb7a94a28
+{
+"attributes": [ 
+   {"name":"fan",  "value":"HIGH"}, 
+   {"name":"target_temperature", "value":22}
+]}
+```
+
+Update device attributes: 
+```javascript
+POST: HOST/deviceData/todevice/DIaa45678aeb7a94a28
+{
+"attributes": [ 
+   {"name":"location",  "value":"Room-1"}, 
+   {"name":"brand", "value":"GoodAirCo!"}
+]}
+```
+
