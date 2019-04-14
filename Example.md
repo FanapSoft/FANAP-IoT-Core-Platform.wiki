@@ -155,3 +155,15 @@ POST: HOST/deviceData/todevice/DIaa45678aeb7a94a28
 ]}
 ```
 
+## Packets Over MQTT
+Format of data (when encryption is off) for platform-to-device:
+```javascript
+Topic: /DIa96846aeb7a94a28/p2d
+{"DeviceName": "AC-Room1", "TimeStamp": 1552012998, "data": [{"fan": "HIGH", "target_temperature": 22}]
+```
+
+Format of device data (to platform):
+```javascript
+Topic: /DIa96846aeb7a94a28/d2p
+{"DeviceName": "AC-Room1", "TimeStamp": 1552013000, "data": [{"fan": "HIGH", "current_temperature": 31}]
+```
