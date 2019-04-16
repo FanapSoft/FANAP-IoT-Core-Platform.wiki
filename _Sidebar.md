@@ -3,6 +3,7 @@
 [Glossary](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Glossary)
 
 [How to Use](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/How-to-Use)
+* [Usage Example](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/Example)
 
 [DeviceType](https://github.com/FanapSoft/FANAP-IoT-Core-Platform/wiki/DeviceType)
 
